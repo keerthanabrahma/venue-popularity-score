@@ -1,0 +1,2001 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d79cf6add701f7fe8a63e860a3015f96 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d79cf6add701f7fe8a63e860a3015f96" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d79cf6add701f7fe8a63e860a3015f96 = L.map(
+                "map_d79cf6add701f7fe8a63e860a3015f96",
+                {
+                    center: [19.054999, 72.8692035],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_dbbb7f98fb0abb799739be82c42940e4 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_dbbb7f98fb0abb799739be82c42940e4.addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var marker_6462a71271e660db36641d6dc702ab30 = L.marker(
+                [19.059455092254506, 72.86477468993515],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_682596bdad18c50f787d959b0b405c75 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fba5af74e72ffd71ac86828133a633c0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_895a208a50d779cdc6b924a85b5e296f = $(`<div id="html_895a208a50d779cdc6b924a85b5e296f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Amazonia</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">49/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Amazonia, Avenue 3, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban ...</i>         </div>         </div>`)[0];
+                popup_fba5af74e72ffd71ac86828133a633c0.setContent(html_895a208a50d779cdc6b924a85b5e296f);
+            
+        
+
+        marker_6462a71271e660db36641d6dc702ab30.bindPopup(popup_fba5af74e72ffd71ac86828133a633c0)
+        ;
+
+        
+    
+    
+                marker_6462a71271e660db36641d6dc702ab30.setIcon(icon_682596bdad18c50f787d959b0b405c75);
+            
+    
+            var marker_642008665f167f42d1dce37ffebe1cdc = L.marker(
+                [19.059030000789434, 72.8647980512403],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_98c9bf86eaaa1a6d79fb4ca16704df19 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7c6fd23439c8cc8ab8bd84f79da02a25 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_39c0dcada3380a743de44388b3a3d897 = $(`<div id="html_39c0dcada3380a743de44388b3a3d897" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">O Pedro</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">50/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">O Pedro, Avenue 3, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban D...</i>         </div>         </div>`)[0];
+                popup_7c6fd23439c8cc8ab8bd84f79da02a25.setContent(html_39c0dcada3380a743de44388b3a3d897);
+            
+        
+
+        marker_642008665f167f42d1dce37ffebe1cdc.bindPopup(popup_7c6fd23439c8cc8ab8bd84f79da02a25)
+        ;
+
+        
+    
+    
+                marker_642008665f167f42d1dce37ffebe1cdc.setIcon(icon_98c9bf86eaaa1a6d79fb4ca16704df19);
+            
+    
+            var marker_559247131cdbf1828c128534deba54d6 = L.marker(
+                [19.05056059634585, 72.86530054516723],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_df3831e93297268a3191f288b48feba5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6386374d86cc1117d733787753f9ca42 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1c167453ebf1caf01b22ce5f3170259c = $(`<div id="html_1c167453ebf1caf01b22ce5f3170259c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Apna Hotel</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">68/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Apna Hotel, Lal Bahadur Shastri Marg, Kala Qila, G/N Ward, Mumbai Zone 2, Mumbai City District, Maha...</i>         </div>         </div>`)[0];
+                popup_6386374d86cc1117d733787753f9ca42.setContent(html_1c167453ebf1caf01b22ce5f3170259c);
+            
+        
+
+        marker_559247131cdbf1828c128534deba54d6.bindPopup(popup_6386374d86cc1117d733787753f9ca42)
+        ;
+
+        
+    
+    
+                marker_559247131cdbf1828c128534deba54d6.setIcon(icon_df3831e93297268a3191f288b48feba5);
+            
+    
+            var marker_c21a1db6b338476462be24831b716529 = L.marker(
+                [19.060966694287785, 72.8686439702018],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_c6969435e2469624b5b586c422492407 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e6f7dd8536ba1955a46c62b73cf57a5d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3eb0c51e8d77362d3be38f6853317334 = $(`<div id="html_3eb0c51e8d77362d3be38f6853317334" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Origami Japanese & Korean Restaurant</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">69/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Origami Japanese & Korean Restaurant, Avenue 3, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone...</i>         </div>         </div>`)[0];
+                popup_e6f7dd8536ba1955a46c62b73cf57a5d.setContent(html_3eb0c51e8d77362d3be38f6853317334);
+            
+        
+
+        marker_c21a1db6b338476462be24831b716529.bindPopup(popup_e6f7dd8536ba1955a46c62b73cf57a5d)
+        ;
+
+        
+    
+    
+                marker_c21a1db6b338476462be24831b716529.setIcon(icon_c6969435e2469624b5b586c422492407);
+            
+    
+            var marker_ef08808073fe8a8552b603992f5a89c2 = L.marker(
+                [19.059263418521248, 72.8649241097385],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_67b35bf91c0e27138e3d37fc1b3ac105 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a6dc49e51d31154cfb4a19b508055826 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5017029561c5a6acfff05dac64bb19ef = $(`<div id="html_5017029561c5a6acfff05dac64bb19ef" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Butterfly High</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">52/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Butterfly High, Avenue 3, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Sub...</i>         </div>         </div>`)[0];
+                popup_a6dc49e51d31154cfb4a19b508055826.setContent(html_5017029561c5a6acfff05dac64bb19ef);
+            
+        
+
+        marker_ef08808073fe8a8552b603992f5a89c2.bindPopup(popup_a6dc49e51d31154cfb4a19b508055826)
+        ;
+
+        
+    
+    
+                marker_ef08808073fe8a8552b603992f5a89c2.setIcon(icon_67b35bf91c0e27138e3d37fc1b3ac105);
+            
+    
+            var marker_301c73b302defc5856ee4c2337ce9e5e = L.marker(
+                [19.060017327895114, 72.87260110247755],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_bf4245d46dd8e1c1e0a38ffd4812750f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_79154c2aba45ca6f0dde01b68c074319 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0bf8677940c6b617313cdd801ef96b1c = $(`<div id="html_0bf8677940c6b617313cdd801ef96b1c" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Metro</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">40/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Metro, A H Wadia Marg, Ram Manohar Lohia Nagar, Kurla West, L Ward, Mumbai Zone 5, Mumbai, Mumbai Su...</i>         </div>         </div>`)[0];
+                popup_79154c2aba45ca6f0dde01b68c074319.setContent(html_0bf8677940c6b617313cdd801ef96b1c);
+            
+        
+
+        marker_301c73b302defc5856ee4c2337ce9e5e.bindPopup(popup_79154c2aba45ca6f0dde01b68c074319)
+        ;
+
+        
+    
+    
+                marker_301c73b302defc5856ee4c2337ce9e5e.setIcon(icon_bf4245d46dd8e1c1e0a38ffd4812750f);
+            
+    
+            var marker_c59930a694aac3f9fe829ac7d060bbbf = L.marker(
+                [19.060368984892694, 72.8657104131643],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_6469eaff7fef4afe27deefb4af585347 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b04131cddf92c1e430c0f2881bd9aa7d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4c7b2282406b89b25f44c5da869a4729 = $(`<div id="html_4c7b2282406b89b25f44c5da869a4729" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Kyma</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">68/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Kyma, BKC - Eastern Express Highway Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mu...</i>         </div>         </div>`)[0];
+                popup_b04131cddf92c1e430c0f2881bd9aa7d.setContent(html_4c7b2282406b89b25f44c5da869a4729);
+            
+        
+
+        marker_c59930a694aac3f9fe829ac7d060bbbf.bindPopup(popup_b04131cddf92c1e430c0f2881bd9aa7d)
+        ;
+
+        
+    
+    
+                marker_c59930a694aac3f9fe829ac7d060bbbf.setIcon(icon_6469eaff7fef4afe27deefb4af585347);
+            
+    
+            var marker_510743ee39e07a2542a09e35c20c4454 = L.marker(
+                [19.060138614841303, 72.86537752073822],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_b10be88d9e331e239b07199cd287cd6c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_82289d4404c3212c110d77b1f8b53bc8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_59ed5e1d679dafe8fc204c91d5daa83b = $(`<div id="html_59ed5e1d679dafe8fc204c91d5daa83b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Sequel</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">63/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Sequel, BKC - Eastern Express Highway Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, ...</i>         </div>         </div>`)[0];
+                popup_82289d4404c3212c110d77b1f8b53bc8.setContent(html_59ed5e1d679dafe8fc204c91d5daa83b);
+            
+        
+
+        marker_510743ee39e07a2542a09e35c20c4454.bindPopup(popup_82289d4404c3212c110d77b1f8b53bc8)
+        ;
+
+        
+    
+    
+                marker_510743ee39e07a2542a09e35c20c4454.setIcon(icon_b10be88d9e331e239b07199cd287cd6c);
+            
+    
+            var marker_2546552db1d054e95aea61033e0ca615 = L.marker(
+                [19.04980991754611, 72.86461089795085],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_6df80017d2f64a809e6ab02087506b01 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_74c9eada98e5f3d78a2949754916b551 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4d2689eb722f3866b14dd23594c7c272 = $(`<div id="html_4d2689eb722f3866b14dd23594c7c272" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Lal Bahadur Shastri Marg</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">39/100</span><br>             <b>Sentiment:</b> Negative<br>             <br>             <i style="font-size: 11px;">Lal Bahadur Shastri Marg, Kala Qila, G/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400...</i>         </div>         </div>`)[0];
+                popup_74c9eada98e5f3d78a2949754916b551.setContent(html_4d2689eb722f3866b14dd23594c7c272);
+            
+        
+
+        marker_2546552db1d054e95aea61033e0ca615.bindPopup(popup_74c9eada98e5f3d78a2949754916b551)
+        ;
+
+        
+    
+    
+                marker_2546552db1d054e95aea61033e0ca615.setIcon(icon_6df80017d2f64a809e6ab02087506b01);
+            
+    
+            var marker_801499c4e6d4c194b1fa53275f2ede3e = L.marker(
+                [19.06057560339345, 72.8627972013476],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_2867d39406d28ccaf9ae7e28d701f2e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e7e2b420367445ade515a2a800a31b63 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ff1c8ee8a66fec34b770c4759bb8b2ba = $(`<div id="html_ff1c8ee8a66fec34b770c4759bb8b2ba" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">CinCin</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">62/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">CinCin, BKC - Eastern Express Highway Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, ...</i>         </div>         </div>`)[0];
+                popup_e7e2b420367445ade515a2a800a31b63.setContent(html_ff1c8ee8a66fec34b770c4759bb8b2ba);
+            
+        
+
+        marker_801499c4e6d4c194b1fa53275f2ede3e.bindPopup(popup_e7e2b420367445ade515a2a800a31b63)
+        ;
+
+        
+    
+    
+                marker_801499c4e6d4c194b1fa53275f2ede3e.setIcon(icon_2867d39406d28ccaf9ae7e28d701f2e9);
+            
+    
+            var marker_c7df2bdc41c9560483fa76df544d2373 = L.marker(
+                [19.061370397302436, 72.86334928037782],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_6a1a1e256c8109c56743df627254225d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ba05af61e0bf60847569253524b69f0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3c0686ee7c08400dcfbae4d2420b9247 = $(`<div id="html_3c0686ee7c08400dcfbae4d2420b9247" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Yauatcha</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">54/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Yauatcha, BKC - Eastern Express Highway Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3...</i>         </div>         </div>`)[0];
+                popup_6ba05af61e0bf60847569253524b69f0.setContent(html_3c0686ee7c08400dcfbae4d2420b9247);
+            
+        
+
+        marker_c7df2bdc41c9560483fa76df544d2373.bindPopup(popup_6ba05af61e0bf60847569253524b69f0)
+        ;
+
+        
+    
+    
+                marker_c7df2bdc41c9560483fa76df544d2373.setIcon(icon_6a1a1e256c8109c56743df627254225d);
+            
+    
+            var marker_cd83402854877546b25c9a5012812512 = L.marker(
+                [19.06069966432428, 72.86280580201355],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_9950b42f3e01a0a67e2875b42fc762ee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_04a0ea5eca5692d3b47e458868bb3951 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_647e74c752b3b8fbbdf9c74b5ea58d02 = $(`<div id="html_647e74c752b3b8fbbdf9c74b5ea58d02" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Nara Thai</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">67/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Nara Thai, BKC - Eastern Express Highway Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone ...</i>         </div>         </div>`)[0];
+                popup_04a0ea5eca5692d3b47e458868bb3951.setContent(html_647e74c752b3b8fbbdf9c74b5ea58d02);
+            
+        
+
+        marker_cd83402854877546b25c9a5012812512.bindPopup(popup_04a0ea5eca5692d3b47e458868bb3951)
+        ;
+
+        
+    
+    
+                marker_cd83402854877546b25c9a5012812512.setIcon(icon_9950b42f3e01a0a67e2875b42fc762ee);
+            
+    
+            var marker_c529a7f8bb5e0eca7240e85e7712e3b0 = L.marker(
+                [19.04808707573874, 72.86356086631025],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_c10e6991af4dd36270408dfb978ec8fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c51fe77a96880e10be83b81a2583df17 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_460aea36b59c73da549a84590d49bebf = $(`<div id="html_460aea36b59c73da549a84590d49bebf" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Sangam Hotel</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">63/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Sangam Hotel, Lal Bahadur Shastri Marg, Kala Qila, G/N Ward, Mumbai Zone 2, Mumbai City District, Ma...</i>         </div>         </div>`)[0];
+                popup_c51fe77a96880e10be83b81a2583df17.setContent(html_460aea36b59c73da549a84590d49bebf);
+            
+        
+
+        marker_c529a7f8bb5e0eca7240e85e7712e3b0.bindPopup(popup_c51fe77a96880e10be83b81a2583df17)
+        ;
+
+        
+    
+    
+                marker_c529a7f8bb5e0eca7240e85e7712e3b0.setIcon(icon_c10e6991af4dd36270408dfb978ec8fd);
+            
+    
+            var marker_4ea64f8fba57362290d2e689bef65a0b = L.marker(
+                [19.064630667288117, 72.86627293033139],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_2e6b5eae263d69cec69454c5a09c4d79 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e733adff5ffadd5378a4aea3d26368f1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cb5c17f820a4f6bc48fa5741915b5544 = $(`<div id="html_cb5c17f820a4f6bc48fa5741915b5544" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Indian Accent</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">66/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Indian Accent, Avenue 3, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Subu...</i>         </div>         </div>`)[0];
+                popup_e733adff5ffadd5378a4aea3d26368f1.setContent(html_cb5c17f820a4f6bc48fa5741915b5544);
+            
+        
+
+        marker_4ea64f8fba57362290d2e689bef65a0b.bindPopup(popup_e733adff5ffadd5378a4aea3d26368f1)
+        ;
+
+        
+    
+    
+                marker_4ea64f8fba57362290d2e689bef65a0b.setIcon(icon_2e6b5eae263d69cec69454c5a09c4d79);
+            
+    
+            var marker_44b4466da7b67c336c820c3fa7e689ba = L.marker(
+                [19.045815763059398, 72.86479600326076],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_a949ecd5ed128d42353a0c59ec6efdf7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5282a73c43f90e20124d2da1bc89e27 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dcfa36e2906048df31e80ca346b90028 = $(`<div id="html_dcfa36e2906048df31e80ca346b90028" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Hotel shraddha</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">37/100</span><br>             <b>Sentiment:</b> Negative<br>             <br>             <i style="font-size: 11px;">Hotel shraddha, Road No 1, Sion East, F/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 40...</i>         </div>         </div>`)[0];
+                popup_c5282a73c43f90e20124d2da1bc89e27.setContent(html_dcfa36e2906048df31e80ca346b90028);
+            
+        
+
+        marker_44b4466da7b67c336c820c3fa7e689ba.bindPopup(popup_c5282a73c43f90e20124d2da1bc89e27)
+        ;
+
+        
+    
+    
+                marker_44b4466da7b67c336c820c3fa7e689ba.setIcon(icon_a949ecd5ed128d42353a0c59ec6efdf7);
+            
+    
+            var marker_38c0d31fc728f093980b030d959e7628 = L.marker(
+                [19.06215738035025, 72.8773433208245],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_335d08869a681c7aae6f16042a250747 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_74d2f16159a3dadbbf79620a19f97a23 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1da6ba48159c1651d0fe32759693dae9 = $(`<div id="html_1da6ba48159c1651d0fe32759693dae9" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">GULAM MOHHAMED SHUBRATI BUILDING;suleman usman mithiwala</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">65/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">GULAM MOHHAMED SHUBRATI BUILDING;suleman usman mithiwala, A H Wadia Marg, Ram Manohar Lohia Nagar, K...</i>         </div>         </div>`)[0];
+                popup_74d2f16159a3dadbbf79620a19f97a23.setContent(html_1da6ba48159c1651d0fe32759693dae9);
+            
+        
+
+        marker_38c0d31fc728f093980b030d959e7628.bindPopup(popup_74d2f16159a3dadbbf79620a19f97a23)
+        ;
+
+        
+    
+    
+                marker_38c0d31fc728f093980b030d959e7628.setIcon(icon_335d08869a681c7aae6f16042a250747);
+            
+    
+            var marker_c7975fc1a937323cbcecb5ed6f4310d6 = L.marker(
+                [19.04518200701404, 72.8643458926431],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_d4ab9d25970718a4a70bd9dbad336914 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_086b6df3c1746d919021754ccdd02383 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b88004f0338048d0ba75ca08ce9df965 = $(`<div id="html_b88004f0338048d0ba75ca08ce9df965" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Aparna</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">50/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Aparna, Road No 1, Sion East, F/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400022, In...</i>         </div>         </div>`)[0];
+                popup_086b6df3c1746d919021754ccdd02383.setContent(html_b88004f0338048d0ba75ca08ce9df965);
+            
+        
+
+        marker_c7975fc1a937323cbcecb5ed6f4310d6.bindPopup(popup_086b6df3c1746d919021754ccdd02383)
+        ;
+
+        
+    
+    
+                marker_c7975fc1a937323cbcecb5ed6f4310d6.setIcon(icon_d4ab9d25970718a4a70bd9dbad336914);
+            
+    
+            var marker_d228c23601007ab1cab4c0a00b07afc4 = L.marker(
+                [19.06350175811701, 72.86260240514945],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_661337fcf8fcc476bd05d5b2a6bb47d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_21271eaa3e21f9566bf5e4892bd0dbbf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7604324bf9b0b6e66c3d1c6361a56800 = $(`<div id="html_7604324bf9b0b6e66c3d1c6361a56800" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Soda Bottle Opener Wala</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">63/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Soda Bottle Opener Wala, Street 5, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, M...</i>         </div>         </div>`)[0];
+                popup_21271eaa3e21f9566bf5e4892bd0dbbf.setContent(html_7604324bf9b0b6e66c3d1c6361a56800);
+            
+        
+
+        marker_d228c23601007ab1cab4c0a00b07afc4.bindPopup(popup_21271eaa3e21f9566bf5e4892bd0dbbf)
+        ;
+
+        
+    
+    
+                marker_d228c23601007ab1cab4c0a00b07afc4.setIcon(icon_661337fcf8fcc476bd05d5b2a6bb47d1);
+            
+    
+            var marker_11cd0c0c34db9a71df92fd883c967b3d = L.marker(
+                [19.047060327162846, 72.86102741262388],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_9d18995ee798cd31544830b78ef5daf8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_510c33dfb6e6d90d3d3008b5ca356d72 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ee7cb4082a8f4d2e8dce548db6e40070 = $(`<div id="html_ee7cb4082a8f4d2e8dce548db6e40070" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Saheel Restaurant</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">43/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Saheel Restaurant, 90 Feet Road, Laxmi Baug, Dharavi, Mumbai Zone 2, Mumbai, Mumbai City District, M...</i>         </div>         </div>`)[0];
+                popup_510c33dfb6e6d90d3d3008b5ca356d72.setContent(html_ee7cb4082a8f4d2e8dce548db6e40070);
+            
+        
+
+        marker_11cd0c0c34db9a71df92fd883c967b3d.bindPopup(popup_510c33dfb6e6d90d3d3008b5ca356d72)
+        ;
+
+        
+    
+    
+                marker_11cd0c0c34db9a71df92fd883c967b3d.setIcon(icon_9d18995ee798cd31544830b78ef5daf8);
+            
+    
+            var marker_3ed52ddf74ac2c1b0962794886de6048 = L.marker(
+                [19.06501438659908, 72.86202509399206],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_a94a23bee990bc25a515a91a8717a8eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_299c0beb72545052618c212c96664a58 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_63e7f1a0e5375bf51a27c6e304b2e806 = $(`<div id="html_63e7f1a0e5375bf51a27c6e304b2e806" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Kailash Sarovar</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">46/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Kailash Sarovar, Bharat Nagar Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, ...</i>         </div>         </div>`)[0];
+                popup_299c0beb72545052618c212c96664a58.setContent(html_63e7f1a0e5375bf51a27c6e304b2e806);
+            
+        
+
+        marker_3ed52ddf74ac2c1b0962794886de6048.bindPopup(popup_299c0beb72545052618c212c96664a58)
+        ;
+
+        
+    
+    
+                marker_3ed52ddf74ac2c1b0962794886de6048.setIcon(icon_a94a23bee990bc25a515a91a8717a8eb);
+            
+    
+            var marker_a4e09ee09de943662255b532c93dc36f = L.marker(
+                [19.06601130206874, 72.8619256605983],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_c4272c0f400359591f87e11608ec12f5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e872dc0ddcf7d94a72242c842a1af8b1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d9fd93d1b69d6c248d42d3465bebdd31 = $(`<div id="html_d9fd93d1b69d6c248d42d3465bebdd31" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Rajwada Thal™</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">53/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Rajwada Thal™, Bharat Nagar Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mu...</i>         </div>         </div>`)[0];
+                popup_e872dc0ddcf7d94a72242c842a1af8b1.setContent(html_d9fd93d1b69d6c248d42d3465bebdd31);
+            
+        
+
+        marker_a4e09ee09de943662255b532c93dc36f.bindPopup(popup_e872dc0ddcf7d94a72242c842a1af8b1)
+        ;
+
+        
+    
+    
+                marker_a4e09ee09de943662255b532c93dc36f.setIcon(icon_c4272c0f400359591f87e11608ec12f5);
+            
+    
+            var marker_212cc87c082e2e0bc340f5a0f96adc89 = L.marker(
+                [19.04238526375691, 72.86409949562818],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_a2d544900485c99750947b5d99ea3fbd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0085ffe8d1a6f57103a6fa7a1b787452 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d198f7a1cfed04eba646a0bcada1a37f = $(`<div id="html_d198f7a1cfed04eba646a0bcada1a37f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Peninsula Veg</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">41/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Peninsula Veg, Sion Circle, Sion Koliwada, Sion East, F/N Ward, Mumbai Zone 2, Mumbai City District,...</i>         </div>         </div>`)[0];
+                popup_0085ffe8d1a6f57103a6fa7a1b787452.setContent(html_d198f7a1cfed04eba646a0bcada1a37f);
+            
+        
+
+        marker_212cc87c082e2e0bc340f5a0f96adc89.bindPopup(popup_0085ffe8d1a6f57103a6fa7a1b787452)
+        ;
+
+        
+    
+    
+                marker_212cc87c082e2e0bc340f5a0f96adc89.setIcon(icon_a2d544900485c99750947b5d99ea3fbd);
+            
+    
+            var marker_9e9d3237d38f7c617c118ea81229dbce = L.marker(
+                [19.042350132407535, 72.8642352671078],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_adb08db202663ffdf0df7cbcfe721245 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ac23e5757b32a77cad0eab2fdd7de99 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_04b0b599f35d7d691ab3565cc5cdbfff = $(`<div id="html_04b0b599f35d7d691ab3565cc5cdbfff" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Hanuman Veg Restaurant</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">55/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Hanuman Veg Restaurant, Road No 8, Sion Koliwada, Sion East, F/N Ward, Mumbai Zone 2, Mumbai City Di...</i>         </div>         </div>`)[0];
+                popup_5ac23e5757b32a77cad0eab2fdd7de99.setContent(html_04b0b599f35d7d691ab3565cc5cdbfff);
+            
+        
+
+        marker_9e9d3237d38f7c617c118ea81229dbce.bindPopup(popup_5ac23e5757b32a77cad0eab2fdd7de99)
+        ;
+
+        
+    
+    
+                marker_9e9d3237d38f7c617c118ea81229dbce.setIcon(icon_adb08db202663ffdf0df7cbcfe721245);
+            
+    
+            var marker_d223f633d108e3719044048d78b3ee12 = L.marker(
+                [19.043026808164825, 72.86178441820044],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_d9d88bede75145084494bfb90b652618 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_17c3d86e2b4a31b74cbca97c2afb1fd1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_76a7232ac7dda892f2c5c0c50eaa7dff = $(`<div id="html_76a7232ac7dda892f2c5c0c50eaa7dff" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Gurukripa</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">62/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Gurukripa, Road No 24, Agarwada Colony, Sion East, F/N Ward, Mumbai Zone 2, Mumbai City District, Ma...</i>         </div>         </div>`)[0];
+                popup_17c3d86e2b4a31b74cbca97c2afb1fd1.setContent(html_76a7232ac7dda892f2c5c0c50eaa7dff);
+            
+        
+
+        marker_d223f633d108e3719044048d78b3ee12.bindPopup(popup_17c3d86e2b4a31b74cbca97c2afb1fd1)
+        ;
+
+        
+    
+    
+                marker_d223f633d108e3719044048d78b3ee12.setIcon(icon_d9d88bede75145084494bfb90b652618);
+            
+    
+            var marker_9463dfeff233cd0bb3de94e80391b89d = L.marker(
+                [19.06946125402988, 72.86952238635958],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_c9a4b2658f4301ea8f920825936b891d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f7d84cec771981bf150c039e4dbebcb3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0c3d1bda381ff8eae12006258e6ce750 = $(`<div id="html_0c3d1bda381ff8eae12006258e6ce750" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">PizzaExpress</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">44/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">PizzaExpress, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mum...</i>         </div>         </div>`)[0];
+                popup_f7d84cec771981bf150c039e4dbebcb3.setContent(html_0c3d1bda381ff8eae12006258e6ce750);
+            
+        
+
+        marker_9463dfeff233cd0bb3de94e80391b89d.bindPopup(popup_f7d84cec771981bf150c039e4dbebcb3)
+        ;
+
+        
+    
+    
+                marker_9463dfeff233cd0bb3de94e80391b89d.setIcon(icon_c9a4b2658f4301ea8f920825936b891d);
+            
+    
+            var marker_db63f23b36871f94ae8c6d784a259c67 = L.marker(
+                [19.0696992799196, 72.87012679245557],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_f0a666ef0d88e7da9e710f7f86e74736 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_db46c6be5d5e15fc0dbd07aac2dfabb0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_60ede153cdc311d23a43418f3fa7c572 = $(`<div id="html_60ede153cdc311d23a43418f3fa7c572" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Hitchki</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">42/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Hitchki, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, ...</i>         </div>         </div>`)[0];
+                popup_db46c6be5d5e15fc0dbd07aac2dfabb0.setContent(html_60ede153cdc311d23a43418f3fa7c572);
+            
+        
+
+        marker_db63f23b36871f94ae8c6d784a259c67.bindPopup(popup_db46c6be5d5e15fc0dbd07aac2dfabb0)
+        ;
+
+        
+    
+    
+                marker_db63f23b36871f94ae8c6d784a259c67.setIcon(icon_f0a666ef0d88e7da9e710f7f86e74736);
+            
+    
+            var marker_ee79fda16cedd4d5ae17c2d972bd24da = L.marker(
+                [19.06409742808027, 72.8821602548163],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_e97c864f02a257cc2b15319b4b581675 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_925ca55ec14a1e3e6f33bf97b4276077 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_66dd0751241d7efe295a68e04e39cb90 = $(`<div id="html_66dd0751241d7efe295a68e04e39cb90" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">cafe nar restarunt</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">38/100</span><br>             <b>Sentiment:</b> Negative<br>             <br>             <i style="font-size: 11px;">cafe nar restarunt, SG Barve Marg, Naware Baug Jagruti Nagar, Kurla East, L Ward, Mumbai Zone 5, Mum...</i>         </div>         </div>`)[0];
+                popup_925ca55ec14a1e3e6f33bf97b4276077.setContent(html_66dd0751241d7efe295a68e04e39cb90);
+            
+        
+
+        marker_ee79fda16cedd4d5ae17c2d972bd24da.bindPopup(popup_925ca55ec14a1e3e6f33bf97b4276077)
+        ;
+
+        
+    
+    
+                marker_ee79fda16cedd4d5ae17c2d972bd24da.setIcon(icon_e97c864f02a257cc2b15319b4b581675);
+            
+    
+            var marker_33c9a10f97d53a1490f860f494c25856 = L.marker(
+                [19.063494910928146, 72.88305425858466],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_63aa8a9b74f3742d435d447c81f28777 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3fcc2e43c901dd9b966fd97de4e14006 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f54c535341de88bc4180bce4b158a6ad = $(`<div id="html_f54c535341de88bc4180bce4b158a6ad" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">sawali hotel</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">46/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">sawali hotel, SG Barve Marg, Naware Baug Jagruti Nagar, Kurla East, L Ward, Mumbai Zone 5, Mumbai, M...</i>         </div>         </div>`)[0];
+                popup_3fcc2e43c901dd9b966fd97de4e14006.setContent(html_f54c535341de88bc4180bce4b158a6ad);
+            
+        
+
+        marker_33c9a10f97d53a1490f860f494c25856.bindPopup(popup_3fcc2e43c901dd9b966fd97de4e14006)
+        ;
+
+        
+    
+    
+                marker_33c9a10f97d53a1490f860f494c25856.setIcon(icon_63aa8a9b74f3742d435d447c81f28777);
+            
+    
+            var marker_7a1b83cace4412a2daa71f0101366106 = L.marker(
+                [19.06467328651816, 72.88256464441815],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_314010ac2080b92c922e363fa4bd222b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cc9657e1a51320995e625dfd1f09224d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c3c1d924fb85fde77441e1bdd2bd4b35 = $(`<div id="html_c3c1d924fb85fde77441e1bdd2bd4b35" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Sheetal Restaurant</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">54/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Sheetal Restaurant, SG Barve Marg, Naware Baug Jagruti Nagar, Kurla East, L Ward, Mumbai Zone 5, Mum...</i>         </div>         </div>`)[0];
+                popup_cc9657e1a51320995e625dfd1f09224d.setContent(html_c3c1d924fb85fde77441e1bdd2bd4b35);
+            
+        
+
+        marker_7a1b83cace4412a2daa71f0101366106.bindPopup(popup_cc9657e1a51320995e625dfd1f09224d)
+        ;
+
+        
+    
+    
+                marker_7a1b83cace4412a2daa71f0101366106.setIcon(icon_314010ac2080b92c922e363fa4bd222b);
+            
+    
+            var marker_8e6e7d176402108cea8cf7d8a0fbc91a = L.marker(
+                [19.05337474133507, 72.88645451547004],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_5aceb8a54022c5e5f378c3c3aaf477cd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_488d647c99a5055325827722d3074b27 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8411660a16edc478752cb26ada481443 = $(`<div id="html_8411660a16edc478752cb26ada481443" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Saroj</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">66/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Saroj, Sion Panvel Highway, Suman Nagar, Chembur, M/W Ward, Mumbai Zone 5, Mumbai, Mumbai Suburban D...</i>         </div>         </div>`)[0];
+                popup_488d647c99a5055325827722d3074b27.setContent(html_8411660a16edc478752cb26ada481443);
+            
+        
+
+        marker_8e6e7d176402108cea8cf7d8a0fbc91a.bindPopup(popup_488d647c99a5055325827722d3074b27)
+        ;
+
+        
+    
+    
+                marker_8e6e7d176402108cea8cf7d8a0fbc91a.setIcon(icon_5aceb8a54022c5e5f378c3c3aaf477cd);
+            
+    
+            var marker_223cee880734668bced56e557cf1e8f1 = L.marker(
+                [19.053448616198892, 72.88583711859528],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_5682ce74320c084562ba851e86f97a52 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d0fe8704c7ffe561cad0692247b39ed9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6fa2d488201bc65d2752a8e1c1eae567 = $(`<div id="html_6fa2d488201bc65d2752a8e1c1eae567" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Sion Panvel Highway</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">63/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Sion Panvel Highway, Suman Nagar, Chembur, M/W Ward, Mumbai Zone 5, Mumbai, Mumbai Suburban District...</i>         </div>         </div>`)[0];
+                popup_d0fe8704c7ffe561cad0692247b39ed9.setContent(html_6fa2d488201bc65d2752a8e1c1eae567);
+            
+        
+
+        marker_223cee880734668bced56e557cf1e8f1.bindPopup(popup_d0fe8704c7ffe561cad0692247b39ed9)
+        ;
+
+        
+    
+    
+                marker_223cee880734668bced56e557cf1e8f1.setIcon(icon_5682ce74320c084562ba851e86f97a52);
+            
+    
+            var marker_fc9523b9d772d001596c24ae87004607 = L.marker(
+                [19.072672026649624, 72.87045258676116],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_3f4ba0b43f66118a2c8ca2853ee3948b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a7499265cc3afb7c33d59acad24c51e4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb0f7d14397c68d47e05a4d7769e05fc = $(`<div id="html_eb0f7d14397c68d47e05a4d7769e05fc" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Burn Bar and Kitchen</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">61/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Burn Bar and Kitchen, Pinnacle Corporate Park, Kanzul Iman Road, Kalina Village, Bandra Kurla Comple...</i>         </div>         </div>`)[0];
+                popup_a7499265cc3afb7c33d59acad24c51e4.setContent(html_eb0f7d14397c68d47e05a4d7769e05fc);
+            
+        
+
+        marker_fc9523b9d772d001596c24ae87004607.bindPopup(popup_a7499265cc3afb7c33d59acad24c51e4)
+        ;
+
+        
+    
+    
+                marker_fc9523b9d772d001596c24ae87004607.setIcon(icon_3f4ba0b43f66118a2c8ca2853ee3948b);
+            
+    
+            var marker_6f15fdf65d33730f1694ebb9b45c0a02 = L.marker(
+                [19.04175806976323, 72.85828640929752],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_fdd074fbd28b24504ce1c5cb293f4dc2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8e1818b1671740372e074e1f74429326 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_53d8453113a72f0ac0afd50e559632d8 = $(`<div id="html_53d8453113a72f0ac0afd50e559632d8" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Mercy Hotel</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">36/100</span><br>             <b>Sentiment:</b> Negative<br>             <br>             <i style="font-size: 11px;">Mercy Hotel, Mahatma Gandhi Road, Joglekar Nagar, G/N Ward, Mumbai Zone 2, Mumbai City District, Mah...</i>         </div>         </div>`)[0];
+                popup_8e1818b1671740372e074e1f74429326.setContent(html_53d8453113a72f0ac0afd50e559632d8);
+            
+        
+
+        marker_6f15fdf65d33730f1694ebb9b45c0a02.bindPopup(popup_8e1818b1671740372e074e1f74429326)
+        ;
+
+        
+    
+    
+                marker_6f15fdf65d33730f1694ebb9b45c0a02.setIcon(icon_fdd074fbd28b24504ce1c5cb293f4dc2);
+            
+    
+            var marker_664b1e3427b78ce0cdc3ef80901f04a7 = L.marker(
+                [19.06141895534314, 72.85194709176773],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_ec19de789351078e7057085e6a471eb6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d53a5e163ec2cad9d3a8052d2831f571 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a76dbe3e537a9a7950737e8a5c65b881 = $(`<div id="html_a76dbe3e537a9a7950737e8a5c65b881" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Garam Masala</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">65/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Garam Masala, Ramakrishna Paramahansa Marg, Sant Dnyaneshwar Nagar, Bandra East, H/E Ward, Mumbai Zo...</i>         </div>         </div>`)[0];
+                popup_d53a5e163ec2cad9d3a8052d2831f571.setContent(html_a76dbe3e537a9a7950737e8a5c65b881);
+            
+        
+
+        marker_664b1e3427b78ce0cdc3ef80901f04a7.bindPopup(popup_d53a5e163ec2cad9d3a8052d2831f571)
+        ;
+
+        
+    
+    
+                marker_664b1e3427b78ce0cdc3ef80901f04a7.setIcon(icon_ec19de789351078e7057085e6a471eb6);
+            
+    
+            var marker_c3f807121f1cf1e36639cec587ae72ea = L.marker(
+                [19.072684596084702, 72.87662634065055],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_19cce50f9c005d04cb9336fa6e9f959f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_186c4a93f96883ee7c5fb1516109ca8f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_034d815eb11e60c684c29a01a3b7da35 = $(`<div id="html_034d815eb11e60c684c29a01a3b7da35" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Deluxe Restaurant</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">56/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Deluxe Restaurant, Lal Bahadur Shastri Marg, Kismat Nagar, Kurla West, L Ward, Mumbai Zone 5, Mumbai...</i>         </div>         </div>`)[0];
+                popup_186c4a93f96883ee7c5fb1516109ca8f.setContent(html_034d815eb11e60c684c29a01a3b7da35);
+            
+        
+
+        marker_c3f807121f1cf1e36639cec587ae72ea.bindPopup(popup_186c4a93f96883ee7c5fb1516109ca8f)
+        ;
+
+        
+    
+    
+                marker_c3f807121f1cf1e36639cec587ae72ea.setIcon(icon_19cce50f9c005d04cb9336fa6e9f959f);
+            
+    
+            var marker_56e5c7124102fe1b0736bb07224b068f = L.marker(
+                [19.074269759909033, 72.87133343958827],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_a586c0c284a11ff20bb8b7b2e30e5a64 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c725d8c591ee845b0d9ffe5a0f376636 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a3a449ba5ad8d62265d65010ae103fd2 = $(`<div id="html_a3a449ba5ad8d62265d65010ae103fd2" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Hotel Ravi Pure Veg</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">45/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Hotel Ravi Pure Veg, Santa Cruz – Chembur Link Road, Kalina Village, Bandra Kurla Complex, H/E Ward,...</i>         </div>         </div>`)[0];
+                popup_c725d8c591ee845b0d9ffe5a0f376636.setContent(html_a3a449ba5ad8d62265d65010ae103fd2);
+            
+        
+
+        marker_56e5c7124102fe1b0736bb07224b068f.bindPopup(popup_c725d8c591ee845b0d9ffe5a0f376636)
+        ;
+
+        
+    
+    
+                marker_56e5c7124102fe1b0736bb07224b068f.setIcon(icon_a586c0c284a11ff20bb8b7b2e30e5a64);
+            
+    
+            var marker_7a067774931fa4b1ae5039043f481da2 = L.marker(
+                [19.06024939719502, 72.850426441891],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_7e8db0b3258e00fe4e6936d9552acbe1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ca89ba4c836939bae94590b2e943dfd4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_908372207359f53b5ca0e429364fe888 = $(`<div id="html_908372207359f53b5ca0e429364fe888" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Chinar Bar and Restaurant</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">56/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Chinar Bar and Restaurant, Ambedkar Chowk, Gandhi Nagar, Bandra East, H/E Ward, Mumbai Zone 3, Mumba...</i>         </div>         </div>`)[0];
+                popup_ca89ba4c836939bae94590b2e943dfd4.setContent(html_908372207359f53b5ca0e429364fe888);
+            
+        
+
+        marker_7a067774931fa4b1ae5039043f481da2.bindPopup(popup_ca89ba4c836939bae94590b2e943dfd4)
+        ;
+
+        
+    
+    
+                marker_7a067774931fa4b1ae5039043f481da2.setIcon(icon_7e8db0b3258e00fe4e6936d9552acbe1);
+            
+    
+            var marker_3153413210d6b8517c50be7ebade1360 = L.marker(
+                [19.057429794747716, 72.84834980041542],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_758d51888ceb6589ccec0b81d2c2ca33 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e22b059489608db4bd67f60cc2ea33c0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_418bc3eb166c2cfd44183f1d59d2dcc3 = $(`<div id="html_418bc3eb166c2cfd44183f1d59d2dcc3" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Belvedere</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">43/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Belvedere, Shri Ramnath Parkar Road, Gandhi Nagar, Bandra East, H/E Ward, Mumbai Zone 3, Mumbai, Mum...</i>         </div>         </div>`)[0];
+                popup_e22b059489608db4bd67f60cc2ea33c0.setContent(html_418bc3eb166c2cfd44183f1d59d2dcc3);
+            
+        
+
+        marker_3153413210d6b8517c50be7ebade1360.bindPopup(popup_e22b059489608db4bd67f60cc2ea33c0)
+        ;
+
+        
+    
+    
+                marker_3153413210d6b8517c50be7ebade1360.setIcon(icon_758d51888ceb6589ccec0b81d2c2ca33);
+            
+    
+            var marker_39d304fe49120a9d3f9bb41028dcdd3a = L.marker(
+                [19.057729347253716, 72.84797053228434],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_46e153b38a55bd87f6b09fb230357009 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f0c574989fc240f2d4a5825241b7a66f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3a8ee9fbd7b89e6bde1980cab54f9792 = $(`<div id="html_3a8ee9fbd7b89e6bde1980cab54f9792" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Amey</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">41/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Amey, Road No 2, Gandhi Nagar, Bandra East, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban Distric...</i>         </div>         </div>`)[0];
+                popup_f0c574989fc240f2d4a5825241b7a66f.setContent(html_3a8ee9fbd7b89e6bde1980cab54f9792);
+            
+        
+
+        marker_39d304fe49120a9d3f9bb41028dcdd3a.bindPopup(popup_f0c574989fc240f2d4a5825241b7a66f)
+        ;
+
+        
+    
+    
+                marker_39d304fe49120a9d3f9bb41028dcdd3a.setIcon(icon_46e153b38a55bd87f6b09fb230357009);
+            
+    
+            var marker_6329f8c1729788cb13dab8d437165de6 = L.marker(
+                [19.062829423318462, 72.84925520327413],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_6c5f9ca86476b9c45aebbbe55381e694 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0bf9760f58c78ba4be520c1d620aff8e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9d2f515c05ad2518ebf91d7d8cb2fd79 = $(`<div id="html_9d2f515c05ad2518ebf91d7d8cb2fd79" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Celebration 365</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">54/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Celebration 365, JL Shirshekar Marg, Gandhi Nagar, Bandra East, H/E Ward, Mumbai Zone 3, Mumbai, Mum...</i>         </div>         </div>`)[0];
+                popup_0bf9760f58c78ba4be520c1d620aff8e.setContent(html_9d2f515c05ad2518ebf91d7d8cb2fd79);
+            
+        
+
+        marker_6329f8c1729788cb13dab8d437165de6.bindPopup(popup_0bf9760f58c78ba4be520c1d620aff8e)
+        ;
+
+        
+    
+    
+                marker_6329f8c1729788cb13dab8d437165de6.setIcon(icon_6c5f9ca86476b9c45aebbbe55381e694);
+            
+    
+            var marker_a5d7f0f1492e2936c01bf6eaf1f30edf = L.marker(
+                [19.077477173081817, 72.86573163798361],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_37d6f339dd233486da25ca76aa2bd8d5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_87953a5fff677cc10688fdb232ecd1e5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fdb727de6db9556111965c04448d2c8f = $(`<div id="html_fdb727de6db9556111965c04448d2c8f" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Shawarma's & More</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">39/100</span><br>             <b>Sentiment:</b> Negative<br>             <br>             <i style="font-size: 11px;">Shawarma's & More, Jawaharlal Nehru Road, Kolivery Village, Kalina, H/E Ward, Mumbai Zone 3, Mumbai,...</i>         </div>         </div>`)[0];
+                popup_87953a5fff677cc10688fdb232ecd1e5.setContent(html_fdb727de6db9556111965c04448d2c8f);
+            
+        
+
+        marker_a5d7f0f1492e2936c01bf6eaf1f30edf.bindPopup(popup_87953a5fff677cc10688fdb232ecd1e5)
+        ;
+
+        
+    
+    
+                marker_a5d7f0f1492e2936c01bf6eaf1f30edf.setIcon(icon_37d6f339dd233486da25ca76aa2bd8d5);
+            
+    
+            var marker_783129485b92627530dc881890a77da5 = L.marker(
+                [19.060801759700233, 72.84735547422973],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_c394d59bcf3b86e44651ec8a1e30aef7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e830c56931c1982efed3ccc8b5f3d335 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6b59e9dc0b14529174ec8356bbed7e4b = $(`<div id="html_6b59e9dc0b14529174ec8356bbed7e4b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Sai Prasad</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">39/100</span><br>             <b>Sentiment:</b> Negative<br>             <br>             <i style="font-size: 11px;">Sai Prasad, Road No 2, Gandhi Nagar, Bandra East, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban D...</i>         </div>         </div>`)[0];
+                popup_e830c56931c1982efed3ccc8b5f3d335.setContent(html_6b59e9dc0b14529174ec8356bbed7e4b);
+            
+        
+
+        marker_783129485b92627530dc881890a77da5.bindPopup(popup_e830c56931c1982efed3ccc8b5f3d335)
+        ;
+
+        
+    
+    
+                marker_783129485b92627530dc881890a77da5.setIcon(icon_c394d59bcf3b86e44651ec8a1e30aef7);
+            
+    
+            var marker_bb4a59c061b279786ab085fb9e62296e = L.marker(
+                [19.057117922841122, 72.84733445028257],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_7d82d0364d20072aae8dd55ade008f16 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c6c247163c655c1c721a34876fb8646b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e792408829c9819c229d57b575ebd034 = $(`<div id="html_e792408829c9819c229d57b575ebd034" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Highway Gomantak</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">39/100</span><br>             <b>Sentiment:</b> Negative<br>             <br>             <i style="font-size: 11px;">Highway Gomantak, Service Road, Gandhi Nagar, Kherwadi, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Subu...</i>         </div>         </div>`)[0];
+                popup_c6c247163c655c1c721a34876fb8646b.setContent(html_e792408829c9819c229d57b575ebd034);
+            
+        
+
+        marker_bb4a59c061b279786ab085fb9e62296e.bindPopup(popup_c6c247163c655c1c721a34876fb8646b)
+        ;
+
+        
+    
+    
+                marker_bb4a59c061b279786ab085fb9e62296e.setIcon(icon_7d82d0364d20072aae8dd55ade008f16);
+            
+    
+            var marker_95e274a3116b761cf7fd426d95cea240 = L.marker(
+                [19.06325248514735, 72.84784737106526],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_b5e9a594a9b4ae7a1dbdb772da435445 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_70cd1f0b5e8c6c6c524656c3afb39dd6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_12099ebe6ba2cb76b99586291ca30867 = $(`<div id="html_12099ebe6ba2cb76b99586291ca30867" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Krishna Restaurant</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">53/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Krishna Restaurant, Service Road, Gandhi Nagar, Kherwadi, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Su...</i>         </div>         </div>`)[0];
+                popup_70cd1f0b5e8c6c6c524656c3afb39dd6.setContent(html_12099ebe6ba2cb76b99586291ca30867);
+            
+        
+
+        marker_95e274a3116b761cf7fd426d95cea240.bindPopup(popup_70cd1f0b5e8c6c6c524656c3afb39dd6)
+        ;
+
+        
+    
+    
+                marker_95e274a3116b761cf7fd426d95cea240.setIcon(icon_b5e9a594a9b4ae7a1dbdb772da435445);
+            
+    
+            var marker_08fb46cbad2650da3b31269c341a0765 = L.marker(
+                [19.045966561093074, 72.84763903676892],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_e8931257c431558cae9649549e1ac0c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9361ff8ecab27a77197a6aada7ba46eb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fee79d770e8d540b5291b0e09d6659f3 = $(`<div id="html_fee79d770e8d540b5291b0e09d6659f3" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Abhinandan Family Restaurant and bar</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">51/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Abhinandan Family Restaurant and bar, Mahim Sion Link Road, Navjivan Society, Mahim, G/N Ward, Mumba...</i>         </div>         </div>`)[0];
+                popup_9361ff8ecab27a77197a6aada7ba46eb.setContent(html_fee79d770e8d540b5291b0e09d6659f3);
+            
+        
+
+        marker_08fb46cbad2650da3b31269c341a0765.bindPopup(popup_9361ff8ecab27a77197a6aada7ba46eb)
+        ;
+
+        
+    
+    
+                marker_08fb46cbad2650da3b31269c341a0765.setIcon(icon_e8931257c431558cae9649549e1ac0c2);
+            
+    
+            var marker_840a2695f36b6020eccba7617e1712d5 = L.marker(
+                [19.04571347669802, 72.8484017474617],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_e2e172a28a3fde5a33217e06976111b9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e012f84feb0780e77f67a5a9acd5dadc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e128353e96a35ff119f8aba68b0ac75b = $(`<div id="html_e128353e96a35ff119f8aba68b0ac75b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Nogauri Ama Milk center</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">64/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Nogauri Ama Milk center, Mahim Sion Link Road, Navjivan Society, Mahim, G/N Ward, Mumbai Zone 2, Mum...</i>         </div>         </div>`)[0];
+                popup_e012f84feb0780e77f67a5a9acd5dadc.setContent(html_e128353e96a35ff119f8aba68b0ac75b);
+            
+        
+
+        marker_840a2695f36b6020eccba7617e1712d5.bindPopup(popup_e012f84feb0780e77f67a5a9acd5dadc)
+        ;
+
+        
+    
+    
+                marker_840a2695f36b6020eccba7617e1712d5.setIcon(icon_e2e172a28a3fde5a33217e06976111b9);
+            
+    
+            var marker_4290ec929a14104bd6b3c63ac097e3ad = L.marker(
+                [19.045181094255877, 72.84787799893736],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_5364afd9644faf7c9d99566c98d53d17 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e26c23aab4bbaff211d7a04f65eede91 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d73004ecbb6b1aaf6eb6a7c09de3568e = $(`<div id="html_d73004ecbb6b1aaf6eb6a7c09de3568e" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Datar Darbar</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">52/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Datar Darbar, 60 Feet Road, Sheshwadi, Mahim, G/N Ward, Mumbai Zone 2, Mumbai City District, Maharas...</i>         </div>         </div>`)[0];
+                popup_e26c23aab4bbaff211d7a04f65eede91.setContent(html_d73004ecbb6b1aaf6eb6a7c09de3568e);
+            
+        
+
+        marker_4290ec929a14104bd6b3c63ac097e3ad.bindPopup(popup_e26c23aab4bbaff211d7a04f65eede91)
+        ;
+
+        
+    
+    
+                marker_4290ec929a14104bd6b3c63ac097e3ad.setIcon(icon_5364afd9644faf7c9d99566c98d53d17);
+            
+    
+            var marker_0a7a2814ae9d58402aa5b83d81e82762 = L.marker(
+                [19.07738060621959, 72.87806372186915],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_d8b921636c83765653cca1b998a3db8d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1618eedadc352d8a799b86031710977c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4fe4f09be7b83a1115f0426e00da43b5 = $(`<div id="html_4fe4f09be7b83a1115f0426e00da43b5" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Karizma Dhaba</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">68/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Karizma Dhaba, Lal Bahadur Shastri Marg, Hallow Pul, Kurla West, L Ward, Mumbai Zone 5, Mumbai, Mumb...</i>         </div>         </div>`)[0];
+                popup_1618eedadc352d8a799b86031710977c.setContent(html_4fe4f09be7b83a1115f0426e00da43b5);
+            
+        
+
+        marker_0a7a2814ae9d58402aa5b83d81e82762.bindPopup(popup_1618eedadc352d8a799b86031710977c)
+        ;
+
+        
+    
+    
+                marker_0a7a2814ae9d58402aa5b83d81e82762.setIcon(icon_d8b921636c83765653cca1b998a3db8d);
+            
+    
+            var marker_181fbef361e203f1fb85626f5c06fd5e = L.marker(
+                [19.045750503597127, 72.84710118466039],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_cc79c9581a5a366dcf94c952fa0fbd51 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6d6a627889000e77e4c8465683a84029 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6774994fbdf875cec2bb8ed729130535 = $(`<div id="html_6774994fbdf875cec2bb8ed729130535" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Shalimar</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">55/100</span><br>             <b>Sentiment:</b> Neutral<br>             <br>             <i style="font-size: 11px;">Shalimar, Mahim Sion Link Road, Navjivan Society, Mahim, G/N Ward, Mumbai Zone 2, Mumbai City Distri...</i>         </div>         </div>`)[0];
+                popup_6d6a627889000e77e4c8465683a84029.setContent(html_6774994fbdf875cec2bb8ed729130535);
+            
+        
+
+        marker_181fbef361e203f1fb85626f5c06fd5e.bindPopup(popup_6d6a627889000e77e4c8465683a84029)
+        ;
+
+        
+    
+    
+                marker_181fbef361e203f1fb85626f5c06fd5e.setIcon(icon_cc79c9581a5a366dcf94c952fa0fbd51);
+            
+    
+            var marker_2d25a5c82e54d91e5acf2dce5c551b7c = L.marker(
+                [19.05424138867375, 72.89296203668958],
+                {
+}
+            ).addTo(map_d79cf6add701f7fe8a63e860a3015f96);
+        
+    
+            var icon_dda47f70572a0d41bd4f33e5a40b7f40 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_255def9ac13d0de2c7ec7b80b595acda = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b21160395df696613d4bc6ec85ab72e3 = $(`<div id="html_b21160395df696613d4bc6ec85ab72e3" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial; width: 250px;">             <h4 style="margin-bottom: 5px; color: #333;">Domino's</h4>             <span style="color: #666; font-size: 12px;">Indian Restaurant</span><br>             <hr style="margin: 5px 0;">             <b>Popularity Score:</b> <span style="font-size: 14px; text-shadow: 0 0 1px;">65/100</span><br>             <b>Sentiment:</b> Positive<br>             <br>             <i style="font-size: 11px;">Domino's, Sion Panvel Highway, Ganesh Nagar, Chembur, M/W Ward, Mumbai Zone 5, Mumbai, Mumbai Suburb...</i>         </div>         </div>`)[0];
+                popup_255def9ac13d0de2c7ec7b80b595acda.setContent(html_b21160395df696613d4bc6ec85ab72e3);
+            
+        
+
+        marker_2d25a5c82e54d91e5acf2dce5c551b7c.bindPopup(popup_255def9ac13d0de2c7ec7b80b595acda)
+        ;
+
+        
+    
+    
+                marker_2d25a5c82e54d91e5acf2dce5c551b7c.setIcon(icon_dda47f70572a0d41bd4f33e5a40b7f40);
+            
+</script>
+</html>
