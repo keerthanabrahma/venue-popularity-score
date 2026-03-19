@@ -4,3 +4,4 @@ textblob
 wordcloud
 matplotlib
 Pillow
+streamlit
